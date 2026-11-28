@@ -11,11 +11,15 @@ $\color{DDDDDD}\text{♡　 　 partner in crimes (ransomribs)　　  }$
 
   <details>
       <summary> ${\textsf{\color{#DDDDDD} pst}}$ </summary>
-I’m sometimes/mostly offtab, but cuddles are VERY, VERY <b>ALLOWEDDDD</b> (comfort cuddles!!). Go ahead!! You can still cuddle me when I’m on “IWEC,” “IWVEC,” “IWC,”,  “DNIUParty/DNIUF/DNIUC,” or anything similar to DNI. Just DO NOT interact if I’m on one of my “DNIs” statuses. Alsouhhhhh. I <b>BITE</b>. interact with caution/EXTREME caution, especially when I’m not in the mood (mood swings grr. if you see me being dry/or like. i put some negative emotions on my name??? ?? i dont freaking know. interact with extreme caution or just DNI. And if you’re gonna cuddle. please don’t ask idm at all (if you see me with friends please ask them if they're comfortable or not)! just don’t interact with me at all). uh whatever just dont be weird. uhm. dont h*mp me unless frrined i will FREAKING hide/block your butt off. my wifi is ALWAYS bad but NOT alaways thp. so its ok.
+I’m sometimes/mostly offtab, but cuddles are VERY, VERY <b>ALLOWEDDDD</b> (comfort cuddles!!). Go ahead!! You can still cuddle me when I’m on “IWEC,” “IWVEC,” “IWC,” "DNIUP/PARTY, DNIUF/DNIUC” or anything similar to DNI. Just DO NOT interact if I’m on one of my “DNIs” statuses.
 <p align="left">
 
 <p align="left">
-(hm: i mostly don't use dnk, dnt, dnc*, smth like that so feel free to do ANYTHING (except hmpinh orelse i will hide you) !! okay. i find covering comforting cuz wht you tryna do brah. are you protecting me. ohhh if you do. ohhhhh. im flattered. you're making me blush(DO NOT TAKE THIS SERIOUSLY PLEASE).)
+Alsouhhhhh. I <b>BITE</b>. interact with caution/EXTREME caution, especially when I’m not in the mood. if you’re gonna cuddle. please don’t ask!!! idm at all (if you see me with friends please ask them if they're comfortable or not). uh whatever just dont be weird on me. uhm. dont h*mp me unless frrined i will FREAKING hide/block your butt off. my wifi is ALWAYS bad but NOT alaways thp. so its ok.
+<p align="left">
+
+<p align="left">
+(hm: i don't use dnk, dnt, dnc*, smth like that so feel free to do ANYTHING (except hmpinh) !! okay. i find covering comforting cuz wht you tryna do brah. are you protecting me. ohhh if you do. ohhhhh. im flattered. you're making me blush(DO NOT TAKE THIS SERIOUSLY PLEASE).)
 <p align="left">
 ________
 <p align="left">
