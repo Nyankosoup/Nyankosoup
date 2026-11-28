@@ -11,7 +11,7 @@ $\color{DDDDDD}\text{♡　 　 partner in crimes (ransomribs)　　  }$
 
   <details>
       <summary> ${\textsf{\color{#DDDDDD} pst}}$ </summary>
-I’m sometimes/mostly offtab, but cuddles are VERY, VERY ALLOWEDDDD (comfort cuddles!!). Go ahead!! You can still cuddle me when I’m on “IWEC,” “IWVEC,” “IWC,” “DNIUP/PARTY,” “DNIUF/DNIUC,” or anything similar to DNI. Just DO NOT interact if I’m on one of my DNI statuses.
+I’m sometimes/mostly offtab, but cuddles are VERY, VERY ALLOWEDDDD (comfort cuddles!!). Go ahead!! You can still cuddle me when I’m on “IWEC,” “IWVEC,” “IWC,” “DNIUP/PARTY,” “DNIUF/DNIUC,” or anything similar to DNI. Just DO NOT interact if I’m on one of my DNI statuses
 <p align="left">
 
 <p align="left">
@@ -19,7 +19,7 @@ Alsouhhhh, I BITE. Interact with caution / EXTREME caution, especially when I’
 <p align="left">
 
 <p align="left">
-Whatever, just don’t be weird with me. And please don’t h*mp me unless we’re friends, or I will FREAKING hide/block your butt off. My Wi-Fi is always bad… but NOT always. So it’s okay.
+Whatever, just don’t be weird with me. And please don’t h*mp me unless we’re friends, or I will FREAKING hide/block your butt off. My Wi-Fi is always bad...... but <b>NOT</b> always. So it’s okay.
 <p align="left">
 
 <p align="left">
