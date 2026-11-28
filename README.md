@@ -11,11 +11,15 @@ $\color{DDDDDD}\text{♡　 　 partner in crimes (ransomribs)　　  }$
 
   <details>
       <summary> ${\textsf{\color{#DDDDDD} pst}}$ </summary>
-I’m sometimes/mostly offtab, but cuddles are VERY, VERY <b>ALLOWEDDDD</b> (comfort cuddles!!). Go ahead!! You can still cuddle me when I’m on “IWEC,” “IWVEC,” “IWC,” "DNIUP/PARTY, DNIUF/DNIUC” or anything similar to DNI. Just DO NOT interact if I’m on one of my “DNIs” statuses.
+I’m sometimes/mostly offtab, but cuddles are VERY, VERY ALLOWEDDDD (comfort cuddles!!). Go ahead!! You can still cuddle me when I’m on “IWEC,” “IWVEC,” “IWC,” “DNIUP/PARTY,” “DNIUF/DNIUC,” or anything similar to DNI. Just DO NOT interact if I’m on one of my DNI statuses.
 <p align="left">
 
 <p align="left">
-Alsouhhhhh. I <b>BITE</b>. interact with caution/EXTREME caution, especially when I’m not in the mood. if you’re gonna cuddle. please don’t ask!!! idm at all (if you see me with friends please ask them if they're comfortable or not). uh whatever just dont be weird on me. uhm. dont h*mp me unless frrined i will FREAKING hide/block your butt off. my wifi is ALWAYS bad but NOT alaways thp. so its ok.
+Alsouhhhh, I BITE. Interact with caution / EXTREME caution, especially when I’m not in the mood. If you’re gonna cuddle, please don’t ask I don’t mind at all! But if you see me with friends ask them if they’re comfortable first (even tho they have ch yea)
+<p align="left">
+
+<p align="left">
+Whatever, just don’t be weird with me. And please don’t h*mp me unless we’re friends, or I will FREAKING hide/block your butt off. My Wi-Fi is always bad… but NOT always. So it’s okay.
 <p align="left">
 
 <p align="left">
@@ -23,11 +27,11 @@ Alsouhhhhh. I <b>BITE</b>. interact with caution/EXTREME caution, especially whe
 <p align="left">
 ________
 <p align="left">
-don't sent invite unless i wanted to rp/hangout/from freind. <b>do NOT</b> do not. sent fried req unless we have interacted be4. <b>semi-verbal</b>, I’m a bit of an ambivert, but I can be really awkward in social settings but its. depending on my mood. I might seem okay at first, but if i get a little too quiet my social battery starts draining really fast. just let me HAVE MY SWEET TIME 
+Don’t send invites unless I want to RP, hang out, or we’re friends. DO NOT send friend requests unless we’ve interacted before. I’m a bit of an ambivert, but I can be awkward in social settings. it depends on my mood. I might seem okay at first, but if I get a little too quiet, my social battery starts draining really fast. Just let me have my sweet time gentlemens!
 <p align="left">
 ________
 <p align="left">
-im usually spotted under bakery (cuddling w bear heh. haha ahahahahahahah HAH hi bear!), the pumpkin patch/farm (spooky month area), docks and library, in UT/DR fandom.. im just. 
+im spotted under bakery (cuddling w bear heh. haha ahahahahahahah HAH hi bear!), the pumpkin patch/farm (spooky month area), docks and library, in UT/DR fandom.. im just. 
 everywhere what so ever. im out of here 
 </details>
 
