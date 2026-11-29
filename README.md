@@ -19,6 +19,6 @@ $${\color{#C4C4C4}{ "Even the Devil Butcher needs a getaway driver."　　"and a
 
 <div align="center">
 
-${\color{#010409}\textsf{.}}$[byi + info](https://github.com/Nyankosoup/byi-info)
+${\color{#010409}\textsf{.}} $[rentry](https://rentry.co/pawitybun) ${\color{#010409}\textsf{.}} $[新book](https://bunniicorn.atabook.org) ${\color{#010409}\textsf{.}}$[byi + info](https://github.com/Nyankosoup/byi-info)
 
 </div>
