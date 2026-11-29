@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Playfair&pause=1000&color=DADADA&width=480&height=90&lines=Even+the+Devil+Butcher+needs+a+getaway+driver.+%28Frank%29;and+a+Sweet+tooth+meets+Sharp+teeth.+%28Bob+Velseb%29" alt="Typing SVG" /></a>
+still wip. pfp made by me (both art and edits) ransomribs art on tumblr
 <p align="center">
 <img width="540" height="462" alt="Untitled206_20261126102346" src="https://github.com/user-attachments/assets/87ea283c-29ec-4806-b376-16e2697b6983" />
   <p align="center">
