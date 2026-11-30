@@ -1,3 +1,7 @@
+<div align="center">
+
+  ![](https://file.garden/atb7S7aTLQHrJ4sv/Ok%20bro)
+
 <p align="center">
 still wip. pfp made by me (both art and edits) ransomribs art below on tumblr. AUHHHH HAPPY 100 FOLLOOWERS!!! CONFETTI EVERYWHERE!!! CONFETTI!!!
 <p align="center">
