@@ -16,6 +16,7 @@ GET OUT OF HERE OMG GO AWAY. STILLW IP. GOOO AWAY. SHOO. SHOOPOOOO. SHOOOOOOOO. 
 
 <div align="center">
 
-${\color{#010409}\textsf{.}} $[rentry](https://rentry.co/pawitybun) ${\color{#010409}\textsf{.}} $[新book](https://bunniicorn.atabook.org) ${\color{#010409}\textsf{.}}$[extended info](https://github.com/Nyankosoup/byi-info)
+
+<a href="https://rentry.co/pawitybun">rentry</a> 　　　   　　<a href="https://bunniicorn.atabook.org">新book</a> 　　　 　 <a href="https://github.com/Nyankosoup/byi-info">extended info</a>
 
 </div>
