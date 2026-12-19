@@ -1,7 +1,7 @@
 <div align="center">
 
 <p align="center">
-GET OUT OF HERE OMG GO AWAY. pfp by me btw.
+GET OUT OF HERE OMG GO AWAY. pfp by me btw. STILLW IP. GOOO AWAY. SHOO. SHOOPOOOO. SHOOOOOOOO. SHOOOOOOOO ok sorry
 
   <p align="center"> <img src=https://komarev.com/ghpvc/?username=Nyankosoup&color=DDDDDD&style=flat-square&label=kidnapped+bnuy>
 
