@@ -10,7 +10,7 @@ GET OUT OF HERE OMG GO AWAY. STILLW IP. GOOO AWAY. SHOO. SHOOPOOOO. SHOOOOOOOO. 
 
 
 
-  <p align="center"> <img src=https://komarev.com/ghpvc/?username=Nyankosoup&color=536A6C&style=flat-square&label=kidnapped+bnuy>
+  <p align="center"> <img src=https://komarev.com/ghpvc/?username=Nyankosoup&color=536A6C&style=flat-square&label=kidnᨡpped+bnuy>
 
 <p align="left"></p>
 
