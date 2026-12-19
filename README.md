@@ -1,7 +1,7 @@
 <div align="center">
 
 <p align="center">
-GET OUT OF HERE OMG GO AWAY. STILLW IP. GOOO AWAY. SHOO. SHOOPOOOO. SHOOOOOOOO. SHOOOOOOOO ok sorry
+${\textsf{\color{#8092AA} still　　wip　　bear　　with　　me }}$
   
 
 <p align="center">
